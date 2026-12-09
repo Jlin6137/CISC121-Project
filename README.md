@@ -10,7 +10,9 @@ When moving into a new place, you want the boxes you need first (and the fragile
 - **Scoring rule:** `score = 3 × priority + 2 × fragility + weight_kg ÷ 10`. Priority matters most (what you need first), fragility next (fragile boxes are loaded last so nothing is stacked on them), weight is a small tie-breaker.
 
 ## Demo
-<!-- TODO: add a screenshot or GIF, e.g. ![demo](screenshots/demo.gif) -->
+|[Input table](screenshots/Input.png)|
+|[Quick Sort mid-step showing pivot and comparison](screenshots/Sorting.qt)|
+|[Final ranked result](screenshots/Result.png)|
 
 ## Problem Breakdown & Computational Thinking
 
@@ -79,8 +81,8 @@ Automated tests are in `test_app.py`. They compare the Quick Sort result with Py
 | Input not changed | 2 boxes | user's list unchanged | ✅ passed |
 | Bad weight | weight = "heavy" | error: weight_kg must be a number | ✅ shown |
 | Out of range | fragility = 7 | error: must be 1 to 5 | ✅ shown |
-| Empty table | no rows | error: table is empty | <!-- TODO: check in app --> |
-| Too many | 16 rows | error: at most 15 items | <!-- TODO: check in app --> |
+|[Error message for invalid input](screenshots/EmptyError.png)|
+|[All tests passing](screenshots/Tests.png)|
 
 <!-- TODO: add screenshots of a run and of one error message -->
 
