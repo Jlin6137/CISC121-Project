@@ -64,7 +64,7 @@ Then open http://localhost:7860. Run the tests with `python test_app.py`.
 **Deploying on Render:** create a Web Service from this repo with build command `pip install -r requirements.txt` and start command `python app.py`. The app reads Render's `PORT` variable automatically.
 
 ## Render Link
-<!-- TODO: paste your Render URL -->
+https://cisc121-project-qkr7.onrender.com
 
 ## Testing
 
